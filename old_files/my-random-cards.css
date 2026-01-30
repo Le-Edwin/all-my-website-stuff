@@ -1,0 +1,19 @@
+.card{
+    text-align: center;
+background-color: rgb(150, 255, 255);
+height: 300px;
+width: 250px;
+border-image-width: auto;
+}
+.card1{
+text-align: center;
+background-color: rgb(255, 255, 150);
+height: 300px;
+width: 250px;
+}
+.card2{
+text-align: center;
+background-color: rgb(255, 150, 255);
+height: 600px;
+width: 250px;
+}

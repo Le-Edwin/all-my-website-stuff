@@ -1,0 +1,20 @@
+/* . represents a class selector in CSS */
+.city{color:rgb(0, 0, 255);
+font-family: arial, sans-serif}
+/* # means an ID selector in CSS */
+#London{font-size: 20px;
+font-weight: bold;
+background-color: rgb(0, 255, 255);}
+#Paris{font-size: 20px;
+font-weight: bold;
+background-color: rgb(255, 0, 255);}
+#Tokyo{font-size: 20px;
+font-weight: bold;
+background-color: rgb(255, 255, 0);}
+.city-image{
+border-radius: 50%;
+
+
+
+
+}

@@ -1,0 +1,20 @@
+
+.box-one {
+    background-color: #eb5757;
+    padding: 10px;
+    height: 120px;
+    width: 120px;
+    border: 10px solid #9b51e0;
+    margin: 10px;
+    font-size: 40px;
+    box-sizing:border-box;
+}
+.box-two {
+    background-color: aqua;
+   padding: 30px;
+    height: 100px;
+    width: 100px;
+    border: 40px solid #9b51e0;
+    margin: 10px;
+    font-size: 40px;
+}
